@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Humin — all projects</title>
+  <meta name="description" content="Complete catalog of all projects, experiments, and works." />
+  <meta property="og:title" content="Humin — All Projects" />
+  <meta property="og:description" content="Complete catalog of all projects, experiments, and works." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="/assets/og.jpg" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/fonts/ClashDisplay-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/Satoshi-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/JetBrainsMono-400.woff2" as="font" type="font/woff2" crossorigin />
+  <noscript><style>.preloader{display:none!important}.cursor{display:none!important}[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+  <!-- custom cursor -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="/" class="nav__brand" data-cursor>humin<sup>©</sup></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="/#works" class="nav__link mono" data-cursor data-i18n="nav.works">works</a>
+      <a href="/projects.html" class="nav__link mono" data-cursor data-i18n="nav.allWorks">all works</a>
+      <a href="/#about" class="nav__link mono" data-cursor data-i18n="nav.about">about</a>
+      <a href="/#contact" class="nav__link mono" data-cursor data-i18n="nav.contact">contact</a>
+    </nav>
+    <div class="nav__lang mono" role="group" aria-label="Language">
+      <button class="lang-btn" data-lang="en" data-cursor aria-pressed="true">en</button>
+      <span class="nav__lang-sep">/</span>
+      <button class="lang-btn" data-lang="pl" data-cursor aria-pressed="false">pl</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- catalog hero with contour field -->
+    <section class="catalog-hero">
+      <canvas class="catalog-hero__canvas" aria-hidden="true"></canvas>
+      <div class="catalog-hero__fallback" aria-hidden="true"></div>
+      <h1 class="section-title" data-reveal style="position: relative; z-index: 10;">
+        <span data-i18n="catalog.title">All works</span>
+      </h1>
+    </section>
+
+    <!-- catalog sections: one per category -->
+    <section class="catalog-section">
+      <div class="catalog-section__head">
+        <span class="section-label mono scramble" data-i18n="category.websites">Websites</span>
+      </div>
+      <div data-catalog-category="websites"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="catalog-section__head">
+        <span class="section-label mono scramble" data-i18n="category.singlePage">Single-page sites</span>
+      </div>
+      <div data-catalog-category="singlePage"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="catalog-section__head">
+        <span class="section-label mono scramble" data-i18n="category.games">Games</span>
+      </div>
+      <div data-catalog-category="games"></div>
+    </section>
+
+    <section class="catalog-section">
+      <div class="catalog-section__head">
+        <span class="section-label mono scramble" data-i18n="category.experiments">Experiments</span>
+      </div>
+      <div data-catalog-category="experiments"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span class="mono">© 2026 humin</span>
+    <span class="mono footer__time"><span data-i18n="footer.time">local time</span> — <span class="footer__clock">00:00:00</span></span>
+    <span class="mono footer__status" data-i18n="footer.status">status: available</span>
+  </footer>
+
+  <!-- project overlay (reused from home) -->
+  <div class="overlay" aria-hidden="true">
+    <div class="overlay__backdrop" data-overlay-close></div>
+    <aside class="overlay__panel" role="dialog" aria-modal="true" aria-labelledby="overlay-title" tabindex="-1">
+      <button class="overlay__close mono" data-overlay-close data-cursor aria-label="Close">
+        <span data-i18n="ov.close">close</span> ×
+      </button>
+      <span class="overlay__label mono" data-ov="label"></span>
+      <h3 class="overlay__title" id="overlay-title" data-ov="title"></h3>
+      <p class="overlay__desc" data-ov="desc"></p>
+      <dl class="overlay__meta">
+        <div class="overlay__row">
+          <dt class="mono" data-i18n="ov.role">role</dt>
+          <dd data-ov="role"></dd>
+        </div>
+        <div class="overlay__row">
+          <dt class="mono" data-i18n="ov.stack">stack</dt>
+          <dd data-ov="stack"></dd>
+        </div>
+        <div class="overlay__row">
+          <dt class="mono" data-i18n="ov.year">year</dt>
+          <dd data-ov="year"></dd>
+        </div>
+        <div class="overlay__row">
+          <dt class="mono" data-i18n="ov.status">status</dt>
+          <dd data-ov="status"></dd>
+        </div>
+      </dl>
+      <p class="overlay__note mono" data-i18n="ov.note">full case study in preparation</p>
+    </aside>
+  </div>
+
+  <script type="module" src="/src/catalog-main.js"></script>
+</body>
+</html>

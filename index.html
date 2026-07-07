@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Humin — digital experiences at the intersection of perception, design & AI</title>
+  <meta name="description" content="Humin is a studio practice building digital experiences at the intersection of perception, design and AI." />
+  <meta property="og:title" content="Humin" />
+  <meta property="og:description" content="Digital experiences at the intersection of perception, design & AI." />
+  <meta property="og:type" content="website" />
+  <!-- after deploy, replace with the absolute production URL -->
+  <meta property="og:image" content="/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="/assets/og.jpg" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/fonts/ClashDisplay-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/Satoshi-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/JetBrainsMono-400.woff2" as="font" type="font/woff2" crossorigin />
+  <noscript><style>.preloader{display:none!important}.cursor{display:none!important}[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+  <!-- preloader -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__text mono">calibrating perception</span>
+      <span class="preloader__count mono">00</span>
+    </div>
+  </div>
+
+  <!-- custom cursor -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- grain -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="nav__brand" data-cursor>humin<sup>©</sup></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#works" class="nav__link mono" data-cursor data-i18n="nav.works">works</a>
+      <a href="/projects.html" class="nav__link mono" data-cursor data-i18n="nav.allWorks">all works</a>
+      <a href="#about" class="nav__link mono" data-cursor data-i18n="nav.about">about</a>
+      <a href="#contact" class="nav__link mono" data-cursor data-i18n="nav.contact">contact</a>
+    </nav>
+    <div class="nav__lang mono" role="group" aria-label="Language">
+      <button class="lang-btn" data-lang="en" data-cursor aria-pressed="true">en</button>
+      <span class="nav__lang-sep">/</span>
+      <button class="lang-btn" data-lang="pl" data-cursor aria-pressed="false">pl</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- hero -->
+    <section class="hero">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__fallback" aria-hidden="true"></div>
+      <div class="hero__meta hero__meta--left mono scramble" data-i18n="hero.based">based in poland</div>
+      <div class="hero__meta hero__meta--right mono scramble" data-i18n="hero.status">open for projects — 2026</div>
+      <h1 class="hero__title" aria-label="Humin">
+        <span class="hero__title-line">humin</span>
+      </h1>
+      <p class="hero__tagline" data-reveal data-i18n="hero.tagline">Digital experiences at the intersection of perception, design&nbsp;&amp;&nbsp;AI.</p>
+      <div class="hero__scroll mono" aria-hidden="true">
+        <span data-i18n="hero.scroll">scroll</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- manifest -->
+    <section class="manifest">
+      <span class="section-label mono scramble" data-i18n="manifest.label">hypothesis</span>
+      <p class="manifest__text" data-words data-i18n="manifest.text">Good interfaces don’t fight for attention — they fit the way perception already works. I study cognitive science and build for the web, treating AI as a material, so digital products feel less like software and more like a conversation.</p>
+    </section>
+
+    <!-- works -->
+    <section class="works" id="works">
+      <div class="works__head">
+        <span class="section-label mono scramble" data-i18n="works.label">observations</span>
+        <h2 class="section-title" data-reveal data-i18n="works.title">Selected works</h2>
+      </div>
+
+      <ul class="works__list">
+        <li class="work" data-project="somnia">
+          <button class="work__card" data-cursor-view aria-haspopup="dialog">
+            <div class="work__thumb">
+              <canvas class="work__canvas" data-thumb="0" aria-hidden="true"></canvas>
+            </div>
+            <div class="work__info">
+              <span class="work__label mono" data-i18n="work1.label">trial 01 — 2025</span>
+              <h3 class="work__title">Somnia</h3>
+              <span class="work__tags mono" data-i18n="work1.tags">AI · web app</span>
+            </div>
+          </button>
+        </li>
+        <li class="work" data-project="fovea">
+          <button class="work__card" data-cursor-view aria-haspopup="dialog">
+            <div class="work__thumb">
+              <canvas class="work__canvas" data-thumb="1" aria-hidden="true"></canvas>
+            </div>
+            <div class="work__info">
+              <span class="work__label mono" data-i18n="work2.label">trial 02 — 2025</span>
+              <h3 class="work__title">Fovea</h3>
+              <span class="work__tags mono" data-i18n="work2.tags">cognitive UX · product</span>
+            </div>
+          </button>
+        </li>
+        <li class="work" data-project="tonus">
+          <button class="work__card" data-cursor-view aria-haspopup="dialog">
+            <div class="work__thumb">
+              <canvas class="work__canvas" data-thumb="2" aria-hidden="true"></canvas>
+            </div>
+            <div class="work__info">
+              <span class="work__label mono" data-i18n="work3.label">trial 03 — 2024</span>
+              <h3 class="work__title">Tonus</h3>
+              <span class="work__tags mono" data-i18n="work3.tags">design · development</span>
+            </div>
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- about -->
+    <section class="about" id="about">
+      <div class="about__left">
+        <span class="section-label mono scramble" data-i18n="about.label">subject</span>
+        <h2 class="section-title" data-reveal data-i18n="about.title">The human behind the interface</h2>
+      </div>
+      <div class="about__right">
+        <p class="about__body" data-reveal data-i18n="about.body1">Humin is the studio practice of Piotr — a cognitive science student who builds for the web. I care about how things feel before I care about how they look — perception first, pixels second.</p>
+        <p class="about__body about__body--dim" data-reveal data-i18n="about.body2">I work with AI every day — not as a gimmick, but as a collaborator. The work I like most happens where psychology, design and code stop being separate disciplines.</p>
+        <ul class="caps">
+          <li class="cap" data-reveal>
+            <span class="cap__key mono">design</span>
+            <div class="cap__text">
+              <h3 class="cap__title" data-i18n="cap1.t">Interface & identity</h3>
+              <p class="cap__desc" data-i18n="cap1.d">Art direction, layouts and design systems that respect how people actually read, scan and decide.</p>
+            </div>
+          </li>
+          <li class="cap" data-reveal>
+            <span class="cap__key mono">develop</span>
+            <div class="cap__text">
+              <h3 class="cap__title" data-i18n="cap2.t">Creative development</h3>
+              <p class="cap__desc" data-i18n="cap2.d">Fast, accessible websites with motion and WebGL used narratively — never as decoration.</p>
+            </div>
+          </li>
+          <li class="cap" data-reveal>
+            <span class="cap__key mono">integrate</span>
+            <div class="cap__text">
+              <h3 class="cap__title" data-i18n="cap3.t">AI integration</h3>
+              <p class="cap__desc" data-i18n="cap3.d">Products that use language models as a core material — journaling companions, adaptive tools, living systems.</p>
+            </div>
+          </li>
+          <li class="cap" data-reveal>
+            <span class="cap__key mono">translate</span>
+            <div class="cap__text">
+              <h3 class="cap__title" data-i18n="cap4.t">Cognitive UX</h3>
+              <p class="cap__desc" data-i18n="cap4.d">Turning research on attention, memory and emotion into concrete product decisions.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact" id="contact">
+      <span class="section-label mono scramble" data-i18n="contact.label">response</span>
+      <h2 class="contact__title" data-reveal data-i18n="contact.title">Let’s make something that thinks.</h2>
+      <p class="contact__sub" data-reveal data-i18n="contact.sub">One inbox, read by a human.</p>
+      <a href="mailto:lustroaingarp@gmail.com" class="contact__cta magnetic" data-cursor>
+        <span>lustroaingarp@gmail.com</span>
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span class="mono">© 2026 humin</span>
+    <span class="mono footer__time"><span data-i18n="footer.time">local time</span> — <span class="footer__clock">00:00:00</span></span>
+    <span class="mono footer__status" data-i18n="footer.status">status: available</span>
+  </footer>
+
+  <!-- project overlay -->
+  <div class="overlay" aria-hidden="true">
+    <div class="overlay__backdrop" data-overlay-close></div>
+    <aside class="overlay__panel" role="dialog" aria-modal="true" aria-labelledby="overlay-title" tabindex="-1">
+      <button class="overlay__close mono" data-overlay-close data-cursor aria-label="Close">
+        <span data-i18n="ov.close">close</span> ×
+      </button>
+      <span class="overlay__label mono" data-ov="label"></span>
+      <h3 class="overlay__title" id="overlay-title" data-ov="title"></h3>
+      <p class="overlay__desc" data-ov="desc"></p>
+      <dl class="overlay__meta">
+        <div class="overlay__row">
+          <dt class="mono" data-i18n="ov.role">role</dt>
+          <dd data-ov="role"></dd>
+        </div>
+        <div class="overlay__row">
+          <dt class="mono" data-i18n="ov.stack">stack</dt>
+          <dd data-ov="stack"></dd>
+        </div>
+        <div class="overlay__row">
+          <dt class="mono" data-i18n="ov.year">year</dt>
+          <dd data-ov="year"></dd>
+        </div>
+        <div class="overlay__row">
+          <dt class="mono" data-i18n="ov.status">status</dt>
+          <dd data-ov="status"></dd>
+        </div>
+      </dl>
+      <p class="overlay__note mono" data-i18n="ov.note">full case study in preparation</p>
+    </aside>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

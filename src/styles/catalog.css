@@ -1,0 +1,67 @@
+/* ---------- catalog hero banner ---------- */
+.catalog-hero {
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--pad);
+  overflow: hidden;
+}
+.catalog-hero__canvas,
+.catalog-hero__fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.catalog-hero__fallback {
+  background:
+    radial-gradient(ellipse 60% 45% at 50% 55%, rgba(155, 140, 255, 0.2), transparent 70%),
+    radial-gradient(ellipse 40% 30% at 65% 40%, rgba(232, 163, 61, 0.08), transparent 70%);
+  opacity: 0;
+  transition: opacity 1s;
+}
+.catalog-hero.no-webgl .catalog-hero__fallback { opacity: 1; }
+
+/* ---------- catalog sections ---------- */
+.catalog-section {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(4rem, 10vh, 8rem) var(--pad);
+}
+.catalog-section__head {
+  margin-bottom: clamp(3rem, 8vh, 6rem);
+}
+
+/* Reuse existing grid from .works__list */
+.catalog__list {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: clamp(4rem, 10vh, 8rem) 2rem;
+}
+.catalog__list .work {
+  grid-column: span 12;
+}
+@media (min-width: 900px) {
+  .catalog__list .work:nth-child(odd) {
+    grid-column: 1 / 8;
+  }
+  .catalog__list .work:nth-child(even) {
+    grid-column: 6 / 13;
+    transform: translateY(clamp(2rem, 8vh, 6rem));
+  }
+}
+
+/* Catalog card thumbnail: no WebGL, static CSS background */
+.catalog-work__thumb {
+  background-attachment: fixed;
+  background-size: cover;
+  animation: gradientShift 8s ease-in-out infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
